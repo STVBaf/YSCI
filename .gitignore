@@ -1,0 +1,10 @@
+# 环境变量 / 密钥
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
